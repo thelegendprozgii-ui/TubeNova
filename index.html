@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TubeNova | YouTube Creator Toolkit</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="background-glow"></div>
+
+    <div class="cursor-glow"></div>
+
+    <div id="particles"></div>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+
+            Tube<span>Nova</span>
+
+        </div>
+
+        <ul>
+
+            <li><a href="#">Home</a></li>
+
+            <li><a href="#">Tools</a></li>
+
+            <li><a href="#">About</a></li>
+
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <h1>
+
+            YouTube Creator Toolkit
+
+        </h1>
+
+        <p>
+
+            Download HD thumbnails, explore video information, and use powerful creator tools in one modern dashboard.
+
+        </p>
+
+    </section>
+
+    <!-- Main Tool -->
+
+    <section class="tool-card">
+
+        <h2>
+
+            HD Thumbnail Downloader
+
+        </h2>
+
+        <p>
+
+            Paste any YouTube video link below.
+
+        </p>
+
+        <input
+            type="text"
+            id="videoUrl"
+            placeholder="https://www.youtube.com/watch?v=..."
+        >
+
+        <button id="fetchBtn">
+
+            Get Thumbnail
+
+        </button>
+
+    </section>    <!-- Preview Section -->
+
+    <section class="preview-section">
+
+        <div class="preview-card">
+
+            <img
+                id="thumbnail"
+                src=""
+                alt="Thumbnail Preview"
+            >
+
+            <div class="placeholder" id="placeholder">
+
+                Thumbnail Preview
+
+            </div>
+
+        </div>
+
+        <div class="info-card">
+
+            <h3>
+
+                Video Information
+
+            </h3>
+
+            <div class="info-row">
+
+                <span>Title</span>
+
+                <p id="videoTitle">
+
+                    Waiting...
+
+                </p>
+
+            </div>
+
+            <div class="info-row">
+
+                <span>Channel</span>
+
+                <p id="channelName">
+
+                    Waiting...
+
+                </p>
+
+            </div>
+
+            <div class="info-row">
+
+                <span>Resolution</span>
+
+                <p>
+
+                    HD (1280 × 720)
+
+                </p>
+
+            </div>
+
+            <button id="downloadBtn">
+
+                Download Thumbnail
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+
+    <section class="features">
+
+        <div class="feature-card">
+
+            <h3>
+
+                ⚡ Fast
+
+            </h3>
+
+            <p>
+
+                Get thumbnails instantly.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <h3>
+
+                🟡 HD Quality
+
+            </h3>
+
+            <p>
+
+                Download the highest quality available.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <h3>
+
+                🔒 Safe
+
+            </h3>
+
+            <p>
+
+                No login required.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h2>
+
+            TubeNova
+
+        </h2>
+
+        <p>
+
+            Built for YouTube creators.
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
